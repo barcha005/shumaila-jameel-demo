@@ -4,80 +4,376 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dr Shumaila Jameel — Gynaecologist, Trust Colony, Bahawalpur</title>
-<meta name="description" content="Dr Shumaila Jameel, Gynaecologist in Trust Colony, Bahawalpur. Pregnancy care, safe delivery, help with infertility and PCOS. Phone 0300 0763916.">
+<meta name="description" content="Dr Shumaila Jameel, Gynaecologist in Trust Colony, Bahawalpur. Pregnancy care, safe delivery, help with infertility and PCOS. Rated 4.9 from 92 Google reviews. Message on WhatsApp to ask anything.">
+<!-- Bootstrap 5 — professional template framework -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{background:#FFFFFF;color:#1A1A1A;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.6}
-  a{color:#1E5C3A}
-  .wrap{max-width:680px;margin:0 auto;padding:0 20px}
-  header{border-bottom:1px solid #DDDDDD}
-  .topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:16px 20px;max-width:680px;margin:0 auto}
-  .topbar .name{font-weight:700;font-size:18px}
-  .topbar .name small{display:block;font-weight:400;font-size:14px;color:#555555}
-  .topbar a.phone{color:#1A1A1A;text-decoration:none;font-weight:600;white-space:nowrap}
-  main{padding:32px 0 8px}
-  h1{font-size:30px;line-height:1.25;margin-bottom:8px}
-  .sub{color:#555555;margin-bottom:20px}
-  p{margin-bottom:16px}
-  figure{margin:8px 0 8px}
-  figure img{display:block;width:100%;max-width:640px;height:auto}
-  figcaption{font-size:14px;color:#555555;margin-top:8px}
-  h2{font-size:22px;margin:32px 0 12px;padding-top:24px;border-top:1px solid #DDDDDD}
-  ul{padding-left:20px;margin-bottom:16px}
-  li{margin-bottom:8px}
-  .btn{display:inline-block;background:#1E5C3A;color:#FFFFFF;text-decoration:none;font-weight:600;padding:12px 24px;margin:8px 0 24px}
-  .map{border:1px solid #DDDDDD}
-  .map iframe{display:block;width:100%;height:360px;border:0}
-  footer{border-top:1px solid #DDDDDD;margin-top:40px;padding:20px 0 28px;font-size:14px;color:#555555}
-  @media (max-width:640px){
-    body{font-size:16px}
-    .map iframe{height:300px}
-    .btn{display:block;text-align:center}
+  :root{
+    --teal:#0F766E;
+    --teal-dark:#115E59;
+    --teal-deep:#0B3D36;
+    --mint:#EAF6F3;
+    --mint-soft:#F0FAF7;
+    --sand:#C99B3F;
+    --ink:#1F2A28;
+    --muted:#5B6B68;
+  }
+  body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{font-weight:800;letter-spacing:-.01em}
+  .text-teal{color:var(--teal)!important}
+  .bg-teal{background-color:var(--teal)!important}
+  .bg-mint{background-color:var(--mint)!important}
+  .bg-mint-soft{background-color:var(--mint-soft)!important}
+  .bg-teal-deep{background-color:var(--teal-deep)!important}
+  .btn-teal{background-color:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}
+  .btn-teal:hover{background-color:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+  .btn-outline-teal{border-color:var(--teal);color:var(--teal);font-weight:700}
+  .btn-outline-teal:hover{background-color:var(--teal);color:#fff}
+  .section-pad{padding:84px 0}
+  .eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+  .lead{color:var(--muted)}
+  /* top bar */
+  .topbar{background-color:var(--teal-deep);color:#D7EDE8;font-size:.86rem}
+  .topbar a{color:#fff;text-decoration:none;font-weight:600}
+  .topbar .badge-rating{background-color:rgba(255,255,255,.14);color:#FFE9A8;font-weight:700}
+  /* navbar */
+  .navbar{box-shadow:0 2px 16px rgba(15,118,110,.08)}
+  .navbar-brand{font-weight:800;font-size:1.35rem;color:var(--teal-deep)!important}
+  .navbar-brand small{display:block;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .nav-link{font-weight:600;color:var(--ink)!important}
+  .nav-link:hover{color:var(--teal)!important}
+  /* hero */
+  .hero{background-color:var(--mint)}
+  .hero h1{font-size:clamp(2.4rem,4.6vw,3.6rem);line-height:1.08;color:var(--teal-deep)}
+  .hero-photo{border-radius:1.25rem;box-shadow:0 24px 48px rgba(11,61,54,.18)}
+  .hero-photo-cap{font-size:.85rem;color:var(--muted)}
+  .rating-card{box-shadow:0 12px 32px rgba(11,61,54,.16);border:0;border-radius:1rem}
+  .stars{color:var(--sand);letter-spacing:.1em}
+  /* icon circles */
+  .icon-circle{width:64px;height:64px;border-radius:50%;background-color:var(--mint);color:var(--teal);display:flex;align-items:center;justify-content:center;font-size:1.7rem}
+  .service-card{border:1px solid #E3EDEA;border-radius:1.25rem;transition:transform .2s ease,box-shadow .2s ease}
+  .service-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(11,61,54,.10)}
+  .service-card h3{font-size:1.25rem}
+  .service-card p{color:var(--muted);font-size:.96rem}
+  /* stats */
+  .stat-num{font-size:2.4rem;font-weight:800;color:var(--teal-deep);line-height:1}
+  .stat-label{font-size:.9rem;color:var(--muted);font-weight:600}
+  /* check list */
+  .check-list{list-style:none;padding:0}
+  .check-list li{padding:.45rem 0;font-weight:600}
+  .check-list i{color:var(--teal);margin-right:.55rem}
+  /* about photo */
+  .about-photo{border-radius:1.25rem;box-shadow:0 24px 48px rgba(11,61,54,.14)}
+  .exp-badge{background-color:var(--teal-deep);color:#fff;border-radius:1rem;box-shadow:0 12px 28px rgba(11,61,54,.22)}
+  /* review summary */
+  .review-big{font-size:3.6rem;font-weight:800;color:var(--teal-deep);line-height:1}
+  .review-photo{border-radius:1.25rem}
+  /* cta band */
+  .cta-band{background-color:var(--teal);border-radius:1.5rem}
+  /* map */
+  .map-frame{border:1px solid #E3EDEA;border-radius:1.25rem;overflow:hidden}
+  .map-frame iframe{display:block;width:100%;height:400px;border:0}
+  .contact-item{display:flex;gap:.9rem;align-items:flex-start;padding:1rem 0;border-bottom:1px solid #EDEFF0}
+  .contact-item:last-child{border-bottom:0}
+  .contact-item .icon-circle{width:48px;height:48px;font-size:1.25rem;flex-shrink:0}
+  /* footer */
+  footer a{color:#BFDCD6;text-decoration:none}
+  footer a:hover{color:#fff}
+  footer .footer-link{color:#BFDCD6}
+  @media (max-width:767px){
+    .section-pad{padding:60px 0}
+    .map-frame iframe{height:300px}
   }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="topbar">
-    <span class="name">Dr Shumaila Jameel<small>Gynaecologist, Trust Colony, Bahawalpur</small></span>
-    <a class="phone" href="tel:+923000763916">0300 0763916</a>
+<!-- ============ TOP BAR ============ -->
+<div class="topbar py-2">
+  <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+    <div>
+      <i class="bi bi-telephone-fill me-1"></i>
+      <a href="tel:+923000763916">0300 0763916</a>
+      <span class="mx-2 d-none d-sm-inline">|</span>
+      <span class="d-none d-sm-inline"><i class="bi bi-geo-alt-fill me-1"></i>Trust Colony, Bahawalpur</span>
+    </div>
+    <div class="d-flex align-items-center gap-2">
+      <span class="badge badge-rating rounded-pill px-3 py-1"><i class="bi bi-star-fill"></i> 4.9 · 92 Google reviews</span>
+      <a href="https://wa.me/923000763916?text=Assalam-o-Alaikum!%20Dr%20Shumaila%20Jameel%20ki%20clinic%20ke%20baare%20mein%20maloom%20karna%20hai." class="d-none d-md-inline"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Dr Shumaila Jameel
+      <small>Gynaecologist · Trust Colony</small>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+          <a class="btn btn-teal rounded-pill px-4" href="https://wa.me/923000763916?text=Assalam-o-Alaikum!%20Dr%20Shumaila%20Jameel%20ki%20clinic%20ke%20baare%20mein%20maloom%20karna%20hai."><i class="bi bi-whatsapp me-1"></i> Book on WhatsApp</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header id="home" class="hero">
+  <div class="container py-5">
+    <div class="row align-items-center g-5 py-lg-4">
+      <div class="col-lg-6">
+        <span class="badge bg-white text-teal border rounded-pill px-3 py-2 mb-3"><i class="bi bi-patch-check-fill me-1"></i> Gynaecologist · Trust Colony, Bahawalpur</span>
+        <h1>Pregnancy care in Trust Colony, Bahawalpur</h1>
+        <p class="lead fs-5 mt-3">Dr Shumaila Jameel looks after women before, during and after pregnancy — check-ups through all nine months, safe delivery, and help with the worries in between.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a class="btn btn-teal btn-lg rounded-pill px-4" href="https://wa.me/923000763916?text=Assalam-o-Alaikum!%20Dr%20Shumaila%20Jameel%20ki%20clinic%20ke%20baare%20mein%20maloom%20karna%20hai."><i class="bi bi-whatsapp me-2"></i>Message on WhatsApp</a>
+          <a class="btn btn-outline-teal btn-lg rounded-pill px-4" href="tel:+923000763916"><i class="bi bi-telephone me-2"></i>0300 0763916</a>
+        </div>
+        <p class="mt-4 mb-0 fw-semibold"><span class="stars">★★★★★</span> <span class="text-teal">4.9 out of 5</span> <span class="text-muted">· 92 Google reviews · Women-owned clinic</span></p>
+      </div>
+      <div class="col-lg-6 position-relative">
+        <img class="img-fluid hero-photo w-100" src="https://cdn.top-rated.online/places/ChIJZe30EdiROzkRzQuZuoW1Wjo/8be5cc9bc46b05b323b690f5c68d765831df1f7c3317a56454d40cc92e082084.webp" alt="A newborn baby in the clinic" style="height:520px;object-fit:cover">
+        <p class="hero-photo-cap mt-2 mb-0"><i class="bi bi-camera me-1"></i>Photo from the clinic&rsquo;s Google listing.</p>
+        <div class="card rating-card position-absolute bottom-0 start-0 m-3 px-3 py-3" style="max-width:270px">
+          <div class="d-flex align-items-center gap-3">
+            <div>
+              <div class="fw-bolder fs-4 text-teal lh-1">4.9 <span class="stars fs-6">★★★★★</span></div>
+              <div class="text-muted small mt-1">92 Google reviews</div>
+            </div>
+            <div class="vr"></div>
+            <div class="small fw-semibold">Women-owned clinic · Trust Colony</div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </header>
 
-<main>
-  <div class="wrap">
-    <h1>Dr Shumaila Jameel</h1>
-    <p class="sub">Gynaecologist in Trust Colony, Bahawalpur. Rated 4.9 out of 5 from 92 Google reviews. A women-owned clinic.</p>
-    <p>Dr Shumaila Jameel is a gynaecologist in Trust Colony, Bahawalpur. Her clinic looks after women before, during and after pregnancy, and helps with periods, PCOS and difficulty getting pregnant.</p>
-
-    <figure>
-      <img src="https://cdn.top-rated.online/places/ChIJZe30EdiROzkRzQuZuoW1Wjo/8be5cc9bc46b05b323b690f5c68d765831df1f7c3317a56454d40cc92e082084.webp" alt="A newborn baby at the clinic">
-      <figcaption>Photo from the clinic's Google listing.</figcaption>
-    </figure>
-
-    <h2>What the clinic does</h2>
-    <ul>
-      <li>Pregnancy care — check-ups during pregnancy.</li>
-      <li>Safe delivery — normal delivery and C-section.</li>
-      <li>Trying for a baby — help when pregnancy is taking longer than expected.</li>
-      <li>PCOS and periods — care for irregular periods and PCOS.</li>
-    </ul>
-
-    <h2>Visit the clinic</h2>
-    <p>Address: Trust Colony, Bahawalpur<br>
-    Phone: <a href="tel:+923000763916">0300 0763916</a></p>
-    <a class="btn" href="https://wa.me/923000763916?text=Assalam-o-Alaikum!%20Dr%20Shumaila%20Jameel%20ki%20clinic%20ke%20baare%20mein%20maloom%20karna%20hai.">Message on WhatsApp</a>
-
-    <div class="map">
-      <iframe title="Map — Dr Shumaila Jameel, Trust Colony, Bahawalpur" src="https://www.google.com/maps?q=Dr%20Shumaila%20Jameel%2C%20Trust%20Colony%2C%20Bahawalpur&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+<!-- ============ STATS STRIP ============ -->
+<section class="border-top border-bottom bg-white">
+  <div class="container py-4">
+    <div class="row text-center g-4">
+      <div class="col-6 col-md-3">
+        <div class="stat-num">4.9</div>
+        <div class="stat-label mt-1">Google rating</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-num">92</div>
+        <div class="stat-label mt-1">Google reviews</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-num">4</div>
+        <div class="stat-label mt-1">Care services</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-num">1</div>
+        <div class="stat-label mt-1">Clinic — Trust Colony</div>
+      </div>
     </div>
   </div>
-</main>
+</section>
 
-<footer>
-  <div class="wrap">Demo website by KohWeb — made for Dr Shumaila Jameel, Trust Colony, Bahawalpur.</div>
+<!-- ============ SERVICES ============ -->
+<section id="services" class="section-pad bg-mint-soft">
+  <div class="container">
+    <div class="text-center mx-auto mb-5" style="max-width:640px">
+      <p class="eyebrow mb-2">Services</p>
+      <h2>What the clinic does</h2>
+      <p class="lead">Four things, done carefully. If you are not sure which one you need, message on WhatsApp and ask.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card h-100 p-4">
+          <div class="icon-circle mb-3"><i class="bi bi-heart-pulse"></i></div>
+          <h3>Pregnancy care</h3>
+          <p>Regular check-ups through all nine months, so you and the baby are watched from the first visit.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card h-100 p-4">
+          <div class="icon-circle mb-3"><i class="bi bi-hospital"></i></div>
+          <h3>Safe delivery</h3>
+          <p>Normal delivery and C-section, planned with you in advance — no surprises on the day.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card h-100 p-4">
+          <div class="icon-circle mb-3"><i class="bi bi-people"></i></div>
+          <h3>Trying for a baby</h3>
+          <p>Help and tests when pregnancy is taking longer than expected.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card h-100 p-4">
+          <div class="icon-circle mb-3"><i class="bi bi-clipboard-heart"></i></div>
+          <h3>PCOS &amp; periods</h3>
+          <p>Care for irregular periods, PCOS and the worries that come with them.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT / WHY US ============ -->
+<section id="about" class="section-pad bg-white">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 position-relative">
+        <img class="img-fluid about-photo w-100" src="https://images.pexels.com/photos/2997776/pexels-photo-2997776.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="An expectant mother standing by a window in soft light" style="height:520px;object-fit:cover">
+        <div class="exp-badge position-absolute bottom-0 start-0 m-4 px-4 py-3">
+          <div class="fw-bolder fs-5 lh-1">Women-owned clinic</div>
+          <div class="small mt-1" style="color:#BFDCD6">Run by a woman doctor, for women</div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <p class="eyebrow mb-2">About the clinic</p>
+        <h2>A small clinic in Trust Colony, run by a woman doctor, for women</h2>
+        <p class="lead mt-3">Most women come here when they are expecting a baby — for check-ups through the pregnancy, for a safe delivery, and for the questions that come after.</p>
+        <p class="lead">Others come for help with periods that will not settle, with PCOS, or with trying for a baby. Whatever brings you here, you will be listened to first, and checked properly.</p>
+        <ul class="check-list mt-4">
+          <li><i class="bi bi-check-circle-fill"></i>One clinic, in Trust Colony, Bahawalpur</li>
+          <li><i class="bi bi-check-circle-fill"></i>Message on WhatsApp first — ask anything before you visit</li>
+          <li><i class="bi bi-check-circle-fill"></i>Follow-up visits are part of the care</li>
+        </ul>
+        <a class="btn btn-teal rounded-pill px-4 mt-3" href="https://wa.me/923000763916?text=Assalam-o-Alaikum!%20Dr%20Shumaila%20Jameel%20ki%20clinic%20ke%20baare%20mein%20maloom%20karna%20hai."><i class="bi bi-whatsapp me-2"></i>Ask on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section id="reviews" class="section-pad bg-mint">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <p class="eyebrow mb-2">Patient reviews</p>
+        <h2>What patients say on Google</h2>
+        <div class="d-flex align-items-end gap-3 mt-4">
+          <div class="review-big">4.9</div>
+          <div class="pb-1">
+            <div class="stars fs-4">★★★★★</div>
+            <div class="text-muted fw-semibold">92 Google reviews</div>
+          </div>
+        </div>
+        <p class="lead mt-3">The clinic is rated 4.9 out of 5 from 92 Google reviews.</p>
+        <p class="mb-0 fw-semibold">Have you visited the clinic? <a href="https://www.google.com/maps?q=Dr%20Shumaila%20Jameel%2C%20Trust%20Colony%2C%20Bahawalpur" target="_blank" rel="noopener" class="text-teal">Leave a review on Google</a>.</p>
+      </div>
+      <div class="col-lg-6">
+        <img class="img-fluid review-photo w-100" src="https://images.pexels.com/photos/5424619/pexels-photo-5424619.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A pregnant woman by a window in natural light" style="height:420px;object-fit:cover">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPOINTMENT CTA ============ -->
+<section class="bg-white">
+  <div class="container pb-5">
+    <div class="cta-band text-white p-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <h2 class="text-white mb-2">Want to ask something first?</h2>
+          <p class="mb-0" style="color:#D7EDE8">Message on WhatsApp and say what you need. You will get a reply about when to come to the clinic.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a class="btn btn-light btn-lg rounded-pill px-4 fw-bold text-teal" href="https://wa.me/923000763916?text=Assalam-o-Alaikum!%20Dr%20Shumaila%20Jameel%20ki%20clinic%20ke%20baare%20mein%20maloom%20karna%20hai."><i class="bi bi-whatsapp me-2"></i>Message on WhatsApp</a>
+          <a class="btn btn-outline-light btn-lg rounded-pill px-4 mt-2 mt-sm-0 ms-sm-2 fw-bold" href="tel:+923000763916">Call now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT / CONTACT ============ -->
+<section id="contact" class="section-pad bg-white pt-0">
+  <div class="container">
+    <div class="mb-5">
+      <p class="eyebrow mb-2">Visit the clinic</p>
+      <h2>Find us in Trust Colony</h2>
+      <p class="lead">The map below shows the area — message on WhatsApp if you need directions.</p>
+    </div>
+    <div class="row g-5">
+      <div class="col-lg-7">
+        <div class="map-frame">
+          <iframe title="Map — Dr Shumaila Jameel, Trust Colony, Bahawalpur" src="https://www.google.com/maps?q=Dr%20Shumaila%20Jameel%2C%20Trust%20Colony%2C%20Bahawalpur&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="contact-item">
+          <div class="icon-circle"><i class="bi bi-geo-alt"></i></div>
+          <div>
+            <h3 class="fs-5 mb-1">Address</h3>
+            <p class="text-muted mb-0">Trust Colony, Bahawalpur</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon-circle"><i class="bi bi-telephone"></i></div>
+          <div>
+            <h3 class="fs-5 mb-1">Phone / WhatsApp</h3>
+            <p class="text-muted mb-0"><a href="tel:+923000763916" class="text-teal fw-bold text-decoration-none">0300 0763916</a><br>Call or message any time</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon-circle"><i class="bi bi-calendar-check"></i></div>
+          <div>
+            <h3 class="fs-5 mb-1">Appointments</h3>
+            <p class="text-muted mb-0">On WhatsApp — message first, then visit</p>
+          </div>
+        </div>
+        <a class="btn btn-teal btn-lg rounded-pill px-4 mt-4 w-100" href="https://wa.me/923000763916?text=Assalam-o-Alaikum!%20Dr%20Shumaila%20Jameel%20ki%20clinic%20ke%20baare%20mein%20maloom%20karna%20hai."><i class="bi bi-whatsapp me-2"></i>Message on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-teal-deep text-white pt-5 pb-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h3 class="fs-5 text-white">Dr Shumaila Jameel</h3>
+        <p class="mb-0" style="color:#BFDCD6">Gynaecologist in Trust Colony, Bahawalpur. Pregnancy care, safe delivery, and help with infertility and PCOS.</p>
+      </div>
+      <div class="col-md-4">
+        <h3 class="fs-5 text-white">Quick links</h3>
+        <ul class="list-unstyled mb-0">
+          <li class="mb-2"><a class="footer-link" href="#services">Services</a></li>
+          <li class="mb-2"><a class="footer-link" href="#about">About the clinic</a></li>
+          <li class="mb-2"><a class="footer-link" href="#reviews">Patient reviews</a></li>
+          <li><a class="footer-link" href="#contact">Visit the clinic</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h3 class="fs-5 text-white">Contact</h3>
+        <ul class="list-unstyled mb-0" style="color:#BFDCD6">
+          <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>Trust Colony, Bahawalpur</li>
+          <li class="mb-2"><i class="bi bi-telephone me-2"></i><a href="tel:+923000763916">0300 0763916</a></li>
+          <li><i class="bi bi-star-fill me-2"></i>4.9 · 92 Google reviews</li>
+        </ul>
+      </div>
+    </div>
+    <hr style="border-color:rgba(255,255,255,.15)">
+    <div class="d-flex flex-wrap justify-content-between gap-2 small" style="color:#BFDCD6">
+      <span>Demo website by KohWeb</span>
+      <span>This is a free demo website made for Dr Shumaila Jameel.</span>
+    </div>
+  </div>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
